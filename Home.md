@@ -4,8 +4,7 @@ This project is about implementing the event counter using AVL tree. Each event 
 |Command|Description|Time Complexity|
 |-------|-----------|---------------|
 |Increase(ID, m)| Increase the count of the event ID by m. If ID is not present, insert it. Print the count of ID after the addition | O (log n) |
-|Reduce(ID, m)|Decrease the count of ID by m. If ID’s count becomes less than or equal to 0, remove ID from the counter. Print the count of ID after the deletion, or 0 if ID is
-removed or not present.|O (log n)|
+|Reduce(ID, m)|Decrease the count of ID by m. If ID’s count becomes less than or equal to 0, remove ID from the counter. Print the count of ID after the deletion, or 0 if ID is removed or not present.|O (log n)|
 |Next(ID)|Print ID and count of the event with lowest ID that is greater than ID. Print “0 0” if there is no next ID.|O (log n)|
 |Count(ID)|Print the count of ID. If not present print 0.|O (log n)|
 |Previous(ID)|Print ID and count of the event with greatest ID that is less than ID. Print “0 0” if there is no previous ID.|O (log n)|
@@ -14,8 +13,8 @@ removed or not present.|O (log n)|
 ##Input/output Requirements
 Your program has to support redirected input from a file "file-name" which contains
 the initial sorted list. The command line for this mode is as follows :
-$java bbst file-name
-Input format
+$java bbst file-name 
+Input format 
 n
 ID1 count1
 ID2 count2
