@@ -12,7 +12,8 @@ This project is about implementing the event counter using AVL tree. Each event 
 
 ##Input/output Requirements
 Your program has to support redirected input from a file "file-name" which contains
-the initial sorted list. The command line for this mode is as follows :
+the initial sorted list. The command line for this mode is as follows : 
+```
 $java bbst file-name 
 Input format 
 n
@@ -20,9 +21,12 @@ ID1 count1
 ID2 count2
 ...
 IDn countn
+```
 Assume that IDi < IDi+1 where IDi and counti are positive integers and the total
 count fits in 4-byte integer limits.
-Interactive part:
+
+**Interactive part:**
+
 Read the commands from the standard input stream and print the output to the
 standard output stream. Use the command specifications described in part 1 with
 all lower cases. The command and the arguments are separated by a space, not
